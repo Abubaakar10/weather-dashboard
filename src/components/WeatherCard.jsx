@@ -1,10 +1,14 @@
-function WeatherCard() {
+function WeatherCard({ data }) {
   return (
     <div>
-      <h2>City Name</h2>
-      <p>Temperature: -- °C</p>
-      <p>Humidity: -- %</p>
-      <p>Wind Speed: -- km/h</p>
+      <h2>{data.name}</h2>
+      <p>Temperature: {data.main.temp} °C</p>
+      <p>Humidity: {data.main.humidity} %</p>
+      <p>Wind Speed: {data.wind.speed} km/h</p>
+      <img
+        src={`https://openweathermap.org/img/wn/${data.weather[0].icon}@2x.png`}
+        alt="weather icon"
+      />
     </div>
   );
 }
