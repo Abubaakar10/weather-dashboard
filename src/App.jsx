@@ -40,8 +40,10 @@ function App() {
   };
 
   return (
-    <div>
-      <h1>Weather Dashboard</h1>
+    <div className="min-h-screen bg-blue-100 flex flex-col items-center p-6">
+      <h1 className="text-4xl font-bold mb-6 text-blue-800">
+        Weather Dashboard
+      </h1>
 
       <SearchBar onSearch={fetchWeather} />
 
